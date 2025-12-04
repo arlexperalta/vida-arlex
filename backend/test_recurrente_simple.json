@@ -1,0 +1,12 @@
+{
+  "titulo": "Test simple",
+  "descripcion": "Evento de prueba",
+  "tipo": "evento",
+  "frecuencia": "diaria",
+  "intervalo": 1,
+  "fecha_inicio": "2025-12-01T00:00:00",
+  "hora_inicio": "09:00",
+  "hora_fin": "10:00",
+  "todo_el_dia": false,
+  "activo": true
+}

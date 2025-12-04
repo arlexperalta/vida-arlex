@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Backend específico
+backend/venv/
+backend/.env
+backend/*.db
+backend/alembic/versions/__pycache__/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+.DS_Store
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Deployment
+*.tar.gz
+*.zip
+deploy.log
+gestion-vida.tar.gz
+
+# Temporary files
+*.tmp
+*.bak
+*.old
+
+# Credentials
+*credentials*.txt
+*.pem
+*.key
+
+# Scripts de despliegue locales
+deploy_*.py
+check_server.py
+fix_deployment.py
+complete_install.py
+final_fix.py
+run_installation.py
+deploy_background.py

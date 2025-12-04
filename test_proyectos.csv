@@ -1,0 +1,3 @@
+ID Proyecto,Nombre,Descripción,Estado,Prioridad,Progreso (%),Fecha Creación,Fecha Límite,Fecha Completado,Etiquetas,Notas,Subtarea,Subtarea Completada
+8a58ee6a-4e48-4fd5-b954-c7fe06e00834,Proyecto de Prueba CRUD,Probando el formulario completo,en_progreso,alta,50,2025-11-30 21:20:05,,,,,,
+edf0d5bb-85b9-4aca-b213-37fc52c07d1b,Proyecto de Prueba,Primer proyecto en PostgreSQL,pendiente,alta,25,2025-11-30 21:09:22,,,,,Configurar base de datos,No

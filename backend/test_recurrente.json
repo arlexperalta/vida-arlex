@@ -1,0 +1,15 @@
+{
+  "titulo": "Reunión de equipo",
+  "descripcion": "Reunión semanal del equipo",
+  "tipo": "evento",
+  "frecuencia": "semanal",
+  "intervalo": 1,
+  "dias_semana": [0, 2, 4],
+  "fecha_inicio": "2025-12-01T00:00:00",
+  "fecha_fin": "2026-01-31T00:00:00",
+  "hora_inicio": "09:00",
+  "hora_fin": "10:00",
+  "todo_el_dia": false,
+  "color": "#3b82f6",
+  "activo": true
+}

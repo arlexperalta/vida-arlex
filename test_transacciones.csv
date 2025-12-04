@@ -1,0 +1,5 @@
+Fecha,Tipo,Monto,Moneda,Categoría,Cuenta,Cuenta Destino,Descripción,Notas,Tasa de Cambio,Foto Recibo
+2025-11-30 23:39:00,gasto,20.00,usd,Alimentacion,Banco Bs,,fresco market,,,
+2025-11-30 18:00:00,gasto,50.00,usd,Alimentacion,Efectivo USD,,Compra en supermercado,Compras de la semana,36.50,
+2025-11-15 10:00:00,transferencia,200.00,usd,,Efectivo USD,Banco Bs,Transferencia a cuenta banco,,,
+2025-11-01 08:00:00,ingreso,1500.00,usd,Salario,Efectivo USD,,Salario mensual,,36.50,
